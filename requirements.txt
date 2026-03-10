@@ -1,0 +1,18 @@
+numpy
+pandas
+matplotlib
+scikit-learn==1.3.2
+statsmodels
+seaborn
+ipykernel   #обязательно для venv
+ipywidgets
+
+
+catboost
+optuna
+
+
+#Для uplift моделирования
+scikit-uplift
+causalml
+
